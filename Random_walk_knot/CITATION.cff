@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these programs or data, please cite the paper and this archive."
+title: "The knots a random walker ties: code and data"
+type: software
+authors:
+  - family-names: Chatterjee
+    given-names: Sourin
+# doi: to be entered after the deposit
+# license: to be chosen by the author
+# date-released: to be entered with the deposit
