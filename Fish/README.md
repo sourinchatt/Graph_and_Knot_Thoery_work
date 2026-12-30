@@ -1,5 +1,7 @@
 # Ancillary files for "The asymptotic Willerton fish"
 
+Publication: [AlphaXiv](https://www.alphaxiv.org/abs/2612.willerton-fish-knot-invariants)
+
 `sh run_all.sh` repeats all checks of the computer-assisted part of the proof and all tests (about 15 minutes on one core).
 
 ## Part of the proof

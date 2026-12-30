@@ -1,5 +1,7 @@
 # Code for "Sharp bounds for the Casson invariant of a knot from the numbers of positive and negative crossings"
 
+Publication: [AlphaXiv](https://www.alphaxiv.org/abs/2612.casson-invariant-knot-crossing-bounds)
+
 Theorems 1 and 2 and Proposition 9 are proved by hand and do not depend on these programs. The statement that Conjecture 8 holds
 for all diagrams with at most 12 crossings does depend on `enum.c` and `exhaustive_floor.c`.
 

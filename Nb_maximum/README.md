@@ -1,5 +1,7 @@
 # Code for "The largest non-backtracking Kemeny constant is asymptotic to n^3/297"
 
+Publication: [AlphaXiv](https://www.alphaxiv.org/abs/2612.nonbacktracking-kemeny-constant-extremal-graphs)
+
 Run everything: `./run_all.sh` (about 3 minutes of CPU time, one core). Compare the new logs in `output/` with the expected results below.
 Needs Python 3.9 or later, a C compiler, and numpy for the last script only. nauty is not needed. Used here: Python 3.13.18, gcc 13.3.0, numpy 2.5.3.
 

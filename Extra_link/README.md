@@ -1,5 +1,7 @@
 # Code for "One extra link in a dense network: when does it slow a random walk?"
 
+Publication: [AlphaXiv](https://www.alphaxiv.org/abs/2612.kemeny-braess-paradox-graphons)
+
 No theorem of the paper depends on these scripts. They compare the statements with exact
 finite-graph formulas in **double-precision floating point**. This is evidence, not proof;
 nothing here uses exact or interval arithmetic. Random seeds are fixed.

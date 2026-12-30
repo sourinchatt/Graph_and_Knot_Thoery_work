@@ -1,5 +1,7 @@
 # Code for "Limits of Gauss diagrams and finite type invariants of large knot diagrams"
 
+Publication: [AlphaXiv](https://www.alphaxiv.org/abs/2612.gauss-diagrams-finite-type-invariants)
+
 No proof in the paper depends on these scripts. They test formulas and constructions on examples.
 Requirements: Python 3 with numpy (and matplotlib for the figure), gcc. The C programs are compiled on first use.
 

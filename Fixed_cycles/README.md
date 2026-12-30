@@ -1,5 +1,7 @@
 # Code for "Graphs with the largest non-backtracking Kemeny constant for a fixed number of cycles"
 
+Publication: [AlphaXiv](https://www.alphaxiv.org/abs/2612.nonbacktracking-kemeny-constant-fixed-cycles)
+
 Python 3 with numpy, networkx, sympy. Run every command from this folder, starting with `python3 kenum.py 6`, which writes the lists of kernels `kern2.pkl`, ..., `kern6.pkl` used by the other programs (a few minutes). The outputs of the runs used in the paper are in `results/`.
 
 ## Used in proofs (exact arithmetic decides every comparison)
