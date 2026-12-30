@@ -1,0 +1,13 @@
+torus 14,15      n=  195 rmax=  14 total cycle length=390 (2n=390) comps=15 non-simple=0 levels=1 max level length/(4n/W)=0.05 (b)-violations=0
+torus 25,26      n=  624 rmax=  25 total cycle length=1248 (2n=1248) comps=26 non-simple=0 levels=1 max level length/(4n/W)=0.04 (b)-violations=0
+polygon 20       n=   37 rmax=   3 total cycle length=74 (2n=74) comps=11 non-simple=0 levels=1 max level length/(4n/W)=0.85 (b)-violations=0
+polygon 40       n=  142 rmax=   8 total cycle length=284 (2n=284) comps=29 non-simple=0 levels=1 max level length/(4n/W)=0.21 (b)-violations=0
+walk 100         n=  110 rmax=   8 total cycle length=220 (2n=220) comps=32 non-simple=0 levels=1 max level length/(4n/W)=0.07 (b)-violations=0
+walk 300         n=  288 rmax=  11 total cycle length=576 (2n=576) comps=103 non-simple=0 levels=1 max level length/(4n/W)=0.04 (b)-violations=0
+walk 600         n=  296 rmax=   5 total cycle length=592 (2n=592) comps=156 non-simple=0 levels=1 max level length/(4n/W)=0.06 (b)-violations=0
+annular x10      n=   52 rmax=  19 total cycle length=104 (2n=104) comps=22 non-simple=0 levels=3 max level length/(4n/W)=0.23 (b)-violations=0
+annular x40      n=  205 rmax=  76 total cycle length=410 (2n=410) comps=78 non-simple=0 levels=6 max level length/(4n/W)=0.09 (b)-violations=0
+annular x100     n=  511 rmax= 191 total cycle length=1022 (2n=1022) comps=192 non-simple=0 levels=9 max level length/(4n/W)=0.06 (b)-violations=0
+annular6 x20     n=  168 rmax=  43 total cycle length=336 (2n=336) comps=47 non-simple=0 levels=4 max level length/(4n/W)=0.14 (b)-violations=0
+annular6 x60     n=  886 rmax= 252 total cycle length=1772 (2n=1772) comps=255 non-simple=0 levels=9 max level length/(4n/W)=0.05 (b)-violations=0
+double spiral    n=  300 rmax= 300 total cycle length=600 (2n=600) comps=301 non-simple=0 levels=17 max level length/(4n/W)=0.03 (b)-violations=0

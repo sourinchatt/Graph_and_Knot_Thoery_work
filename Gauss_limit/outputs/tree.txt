@@ -1,0 +1,12 @@
+real curves: genus, balance residual, |mean tau|, E_tau/n^2, max loop pairing
+   torus T(14,15)           n=195  0  0  0.07  -0.0120  1
+   random 30-gon            n= 83  0  0  0.08  -0.0035  1
+   random 50-gon            n=228  0  0  0.01  -0.0009  1
+   4-strand annulus x8      n= 43  0  0  0.35  -0.0032  1
+   4-strand annulus x32     n=163  0  0  0.37  -0.0008  1
+   4-strand annulus x100    n=511  0  0  0.37  -0.0002  1
+   double spiral x20        n= 20  0  0  1.00  +0.0000  0
+   double spiral x200       n=200  0  0  1.00  +0.0000  0
+double rainbow with d=+1 on the outer half of the red and the inner half of the blue chords (red eps=+1, blue eps=-1)
+   n=40: genus 2  balance residual 0  E_tau 0  max |E_tau| inside/outside a chord 0  max loop pairing 20  omega([0,1/8]xY)=+0.250  Polyak-Viro count/n^3=-0.015625  sign formula=+0.000000
+   n=80: genus 2  balance residual 0  E_tau 0  max |E_tau| inside/outside a chord 0  max loop pairing 40  omega([0,1/8]xY)=+0.250  Polyak-Viro count/n^3=-0.015625  sign formula=+0.000000

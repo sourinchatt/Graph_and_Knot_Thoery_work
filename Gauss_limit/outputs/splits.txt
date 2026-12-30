@@ -1,0 +1,6 @@
+4 105 strong splits 22 not a share: 0
+5 945 strong splits 370 not a share: 0
+6 10395 strong splits 5736 not a share: 0
+7 random 6000: strong splits 4003 not a share: 0
+8 random 6000: strong splits 4807 not a share: 0
+9 random 6000: strong splits 5090 not a share: 0

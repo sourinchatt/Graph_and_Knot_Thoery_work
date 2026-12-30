@@ -1,0 +1,2 @@
+300 random diagrams, n <= 11: mismatches  v2 against Jones 0,  v3 against Jones 0,  v2=(E_eps-E_tau)/4 0
+200 random diagrams, n <= 16 (64 with a4 != 0): mismatches  v2 against Alexander 0,  a4 count against Alexander 0

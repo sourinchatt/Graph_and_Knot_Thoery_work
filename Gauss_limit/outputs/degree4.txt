@@ -1,0 +1,11 @@
+a4(T(2,m)) for m=5,7,9; base point independence and a4(descending)=0 on 35 random curves: 0 failures
+T(p,p+1), 3<=p<=18: n=p^2-1, v2=(p^2-1)p(p+2)/24 with all crossings positive, E_tau=-C(p+1,3): 0 failures
+torus shadows T(p,p+1): c_empty/n^3, sum|c_ij|/n^3.5, and the odd parts sum|c_i|, sum|c_ijk|
+   n= 35  0.000622  0.001087  0  0
+   n= 99  0.000650  0.001062  0  0
+   n=195  0.000662  0.001053  0  0
+   n=323  0.000669  0.001049  0  0
+four strands across an annulus (tau far from fair), eps=+1: value/n^k and leading formula
+   n= 42  |mean tau|=0.38  v3/n^3 0.01105 (0.01026)   a4/n^4 0.000439 (0.000406)
+   n= 84  |mean tau|=0.36  v3/n^3 0.01046 (0.01008)   a4/n^4 0.000411 (0.000395)
+   n=163  |mean tau|=0.37  v3/n^3 0.01051 (0.01031)   a4/n^4 0.000415 (0.000406)

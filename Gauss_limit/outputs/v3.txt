@@ -1,0 +1,3 @@
+small random polygons: 2962 diagrams, n <= 24, 783 with v3 != 0, mismatches 0, max |linear part|/n^2.5 = 0.0481
+large random polygons: 60 diagrams, n <= 189, 52 with v3 != 0, mismatches 0, max |linear part|/n^2.5 = 0.0041
+torus shadows T(p,p+1): 6 diagrams, n <= 168, 5 with v3 != 0, mismatches 0, max |linear part|/n^2.5 = 0.0069

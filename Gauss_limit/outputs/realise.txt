@@ -1,0 +1,17 @@
+5-cycle, mixed types and signs: 37 further crossings
+   n= 100 genus 0  v2/n^2 = -0.00850 (block formula -0.00845)   v3/n^3 = -0.00061 (-0.00054)
+   n= 290 genus 0  v2/n^2 = -0.01640 (block formula -0.01670)   v3/n^3 = -0.00141 (-0.00139)
+   n= 802 genus 0  v2/n^2 = -0.02018 (block formula -0.02015)   v3/n^3 = -0.00184 (-0.00180)
+5-cycle, all R, all +: 46 further crossings
+   n= 109 genus 0  v2/n^2 = +0.01422 (block formula +0.01660)   v3/n^3 = +0.00147 (+0.00192)
+   n= 299 genus 0  v2/n^2 = +0.03716 (block formula +0.03532)   v3/n^3 = +0.00645 (+0.00598)
+   n= 811 genus 0  v2/n^2 = +0.04140 (block formula +0.04376)   v3/n^3 = +0.00763 (+0.00826)
+one crossing pair: 12 further crossings
+   n=  36 genus 0  v2/n^2 = -0.01080 (block formula -0.01591)   v3/n^3 = -0.00013 (-0.00054)
+   n= 106 genus 0  v2/n^2 = -0.02706 (block formula -0.02965)   v3/n^3 = -0.00062 (-0.00090)
+   n= 294 genus 0  v2/n^2 = -0.03481 (block formula -0.03517)   v3/n^3 = -0.00081 (-0.00098)
+path on 3 chords: 16 further crossings
+   n=  55 genus 0  v2/n^2 = -0.02314 (block formula -0.02095)   v3/n^3 = -0.00029 (-0.00055)
+   n= 175 genus 0  v2/n^2 = -0.03314 (block formula -0.03440)   v3/n^3 = -0.00172 (-0.00116)
+   n= 499 genus 0  v2/n^2 = -0.03880 (block formula -0.03904)   v3/n^3 = -0.00132 (-0.00140)
+alternating diagrams, eps = const*(-1)^index: 146 random curves, 0 violations
