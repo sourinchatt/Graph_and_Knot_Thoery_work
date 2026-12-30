@@ -1,0 +1,7 @@
+n=3 classes=1 duplicates=0 sum n!/|Aut|=1 labelled graphs=1 OK
+n=4 classes=3 duplicates=0 sum n!/|Aut|=10 labelled graphs=10 OK
+n=5 classes=11 duplicates=0 sum n!/|Aut|=253 labelled graphs=253 OK
+n=6 classes=61 duplicates=0 sum n!/|Aut|=12058 labelled graphs=12058 OK
+n=7 classes=507 duplicates=0 sum n!/|Aut|=1052443 labelled graphs=1052443 OK
+n=8 classes=7442 duplicates=0 sum n!/|Aut|=169488200 labelled graphs=169488200 OK
+LIST COMPLETE

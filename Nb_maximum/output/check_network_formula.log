@@ -1,0 +1,5 @@
+200 random graphs: exact formula error < 1e-9: True; 1+K_E-K_V > 0: True; crossing formula error < 1e-9: True
+two K_8 and 2 copies of K_4, n = 24: 297 K_E/n^3 = 4.6141   297 K_V/n^3 = 2.0829
+two K_16 and 4 copies of K_4, n = 48: 297 K_E/n^3 = 2.8031   297 K_V/n^3 = 1.4885
+two K_24 and 6 copies of K_4, n = 72: 297 K_E/n^3 = 2.1966 
+two K_32 and 8 copies of K_4, n = 96: 297 K_E/n^3 = 1.8946 

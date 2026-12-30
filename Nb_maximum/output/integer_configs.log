@@ -1,0 +1,9 @@
+N=9 configurations=47 smallest slack 1/88 = 0.01136 at types ((0, 1), (0, 1), (0, 1)) O=2 | smallest certificate slack 0.01136
+N=10 configurations=80 smallest slack 1/55 = 0.01818 at types ((0, 1), (0, 1), (1, 1)) O=2 | smallest certificate slack 0.01818
+N=11 configurations=132 smallest slack 1/40 = 0.02500 at types ((0, 1), (0, 1), (1, 1)) O=3 | smallest certificate slack 0.02500
+N=12 configurations=211 smallest slack 53/1320 = 0.04015 at types ((0, 1), (3, 3)) O=2 | smallest certificate slack 0.04015
+N=13 configurations=335 smallest slack 7/110 = 0.06364 at types ((0, 1), (0, 1), (0, 1), (1, 1)) O=3 | smallest certificate slack 0.06364
+N=14 configurations=518 smallest slack 1/22 = 0.04545 at types ((0, 1), (0, 1), (3, 3)) O=2 | smallest certificate slack 0.04545
+N=15 configurations=796 smallest slack 91/1320 = 0.06894 at types ((0, 1), (0, 1), (3, 3)) O=3 | smallest certificate slack 0.06894
+N=16 configurations=1208 smallest slack 37/440 = 0.08409 at types ((0, 1), (0, 1), (0, 1), (3, 3)) O=2 | smallest certificate slack 0.08409
+total 3327 configurations, F_max < 2N/11 in all; smallest slack 1/88; rows whose multiplier does not certify: 0

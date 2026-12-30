@@ -1,0 +1,48 @@
+== all blocks with N <= 7
+blocks 11621, path pairs tested 29499, blocks where the list was cut at 200000 pairs: 0
+  order of shared vertices                     tested        29499  failures 0
+  every segment has a single vertex            tested        31058  failures 0
+  chords                                       tested       306639  failures 0
+  window of three                              tested        96820  failures 0
+  cross edges stay in segment                  tested        19308  failures 0
+  cross edges window                           tested         1405  failures 0
+  no common neighbour                          tested         4763  failures 0
+  degree formulas                              tested       113117  failures 0
+  incidence bound                              tested        29499  failures 0
+  R(Q)<=F                                      tested        29499  failures 0
+  F<2N/11 (N>=9)                               tested            0  failures 0
+  segment exchange                             tested          870  failures 0
+  potential: at most 2 path vertices per level tested        29499  failures 0
+ALL PASSED
+== random blocks, 9 <= N <= 16
+blocks 200000, path pairs tested 2484998, blocks where the list was cut at 200000 pairs: 0
+  order of shared vertices                     tested      2484998  failures 0
+  every segment has a single vertex            tested      3147556  failures 0
+  chords                                       tested     70146300  failures 0
+  window of three                              tested     19542079  failures 0
+  cross edges stay in segment                  tested     17270910  failures 0
+  cross edges window                           tested      5233295  failures 0
+  no common neighbour                          tested      7143147  failures 0
+  degree formulas                              tested     19319833  failures 0
+  incidence bound                              tested      2484998  failures 0
+  R(Q)<=F                                      tested      2484998  failures 0
+  F<2N/11 (N>=9)                               tested      2456458  failures 0
+  segment exchange                             tested        80758  failures 0
+  potential: at most 2 path vertices per level tested      2484998  failures 0
+ALL PASSED
+== random blocks, 17 <= N <= 24
+blocks 100000, path pairs tested 6535021, blocks where the list was cut at 200000 pairs: 0
+  order of shared vertices                     tested      6535021  failures 0
+  every segment has a single vertex            tested     10086041  failures 0
+  chords                                       tested    313938243  failures 0
+  window of three                              tested     86750331  failures 0
+  cross edges stay in segment                  tested     80997640  failures 0
+  cross edges window                           tested     26304111  failures 0
+  no common neighbour                          tested     20149802  failures 0
+  degree formulas                              tested     75272104  failures 0
+  incidence bound                              tested      6535021  failures 0
+  R(Q)<=F                                      tested      6535021  failures 0
+  F<2N/11 (N>=9)                               tested      6531562  failures 0
+  segment exchange                             tested       266814  failures 0
+  potential: at most 2 path vertices per level tested      6535021  failures 0
+ALL PASSED

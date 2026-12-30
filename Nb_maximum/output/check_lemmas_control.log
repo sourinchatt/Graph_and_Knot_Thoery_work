@@ -1,0 +1,32 @@
+== control, N <= 7, total length T+1
+blocks 11621, path pairs tested 69649, blocks where the list was cut at 200000 pairs: 0
+  order of shared vertices                     tested        69649  failures 0
+  every segment has a single vertex            tested        74434  failures 0
+  chords                                       tested       871990  failures 96316
+  window of three                              tested       216220  failures 45992
+  cross edges stay in segment                  tested       149601  failures 71791
+  cross edges window                           tested        25887  failures 60
+  no common neighbour                          tested         8452  failures 262
+  degree formulas                              tested       317228  failures 149148
+  incidence bound                              tested        69649  failures 816
+  R(Q)<=F                                      tested        69649  failures 0
+  F<2N/11 (N>=9)                               tested            0  failures 0
+  segment exchange                             tested         2247  failures 0
+  potential: at most 2 path vertices per level tested        69649  failures 69649
+SOME FAILURES
+== control, N <= 7, total length T+3
+blocks 11621, path pairs tested 288189, blocks where the list was cut at 200000 pairs: 0
+  order of shared vertices                     tested       288189  failures 10474
+  every segment has a single vertex            tested       409865  failures 0
+  chords                                       tested      4153759  failures 1243617
+  window of three                              tested       471992  failures 248083
+  cross edges stay in segment                  tested      1822283  failures 1334529
+  cross edges window                           tested       642077  failures 35867
+  no common neighbour                          tested            0  failures 0
+  degree formulas                              tested      1649423  failures 1251741
+  incidence bound                              tested       277715  failures 71537
+  R(Q)<=F                                      tested       277715  failures 0
+  F<2N/11 (N>=9)                               tested            0  failures 0
+  segment exchange                             tested        64632  failures 0
+  potential: at most 2 path vertices per level tested       288189  failures 288189
+SOME FAILURES

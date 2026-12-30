@@ -1,0 +1,7 @@
+N=3 graphs=1 pairs=3 removed=0 blocks=3 max R=1/2 (0.5000) bound=6/11 (0.5455) maximisers=3 equality=0 gap/N=0.01515
+N=4 graphs=3 pairs=18 removed=0 blocks=18 max R=8/11 (0.7273) bound=8/11 (0.7273) maximisers=6 equality=6 gap/N=0.01515
+N=5 graphs=11 pairs=110 removed=0 blocks=110 max R=5/6 (0.8333) bound=10/11 (0.9091) maximisers=1 equality=0 gap/N=0.01515
+N=6 graphs=61 pairs=915 removed=9 blocks=906 max R=11/12 (0.9167) bound=12/11 (1.0909) maximisers=2 equality=0 gap/N=0.02904
+N=7 graphs=507 pairs=10647 removed=63 blocks=10584 max R=13/12 (1.0833) bound=14/11 (1.2727) maximisers=1 equality=0 gap/N=0.02706
+N=8 graphs=7442 pairs=208376 removed=618 blocks=207758 max R=205/168 (1.2202) bound=16/11 (1.4545) maximisers=2 equality=0 gap/N=0.02929
+total blocks 219379 | R <= 2N/11 in every case | equality graphs ['C~'] | determinant cross-check passed
