@@ -12,8 +12,6 @@ This repository contains source code, data, and reproducibility scripts for seve
 | [`Nb_maximum/`](Nb_maximum/) | *The largest non-backtracking Kemeny constant is asymptotic to n^3/297* | [AlphaXiv](https://www.alphaxiv.org/abs/2612.nonbacktracking-kemeny-constant-extremal-graphs) |
 | [`Random_walk_knot/`](Random_walk_knot/) | *The knots a random walker ties: knotting and linking of erased loops in three dimensions* | [10.13140/RG.2.2.17563.71204](https://doi.org/10.13140/RG.2.2.17563.71204) |
 
-Six publications appear in the [AlphaXiv "My Publications" collection](https://www.alphaxiv.org/bookmarks?folder=my-publications). The Random Walk Knot publication is hosted on [ResearchGate](https://www.researchgate.net/search/publication?q=Knot%20created%20by%20a%203d%20random%20walk).
-
 Each folder has its own README with the relevant code, data, and reproduction instructions.
 
 ## License
