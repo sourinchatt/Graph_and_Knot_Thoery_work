@@ -1,0 +1,33 @@
+contour formula vs eigenvalues, max error / median effect, 200 pairs: ['2.3e-10', '2.5e-11', '9.6e-12', '1.2e-11']
+constants p=0.5 c=1: alpha 1.377896895397 1.377896895397  V 0.451007119176 0.451007119176 0.451007119176
+constants p=0.3 c=2: alpha 22.329641244991 22.329641244991  V 2011.005622072645 2011.005622072648 2011.005622072648
+onset n=1200 p=0.5 q*=13.01
+  graph 0 Braess (nonedges, edges) at q/q* = (0.6, 0.8, 1.0, 1.2, 1.5, 2.0) [(0, 0), (0, 0), (0, 0), (15, 15), (222, 265), (2344, 2430)]
+  graph 1 Braess (nonedges, edges) at q/q* = (0.6, 0.8, 1.0, 1.2, 1.5, 2.0) [(0, 0), (0, 0), (2, 1), (25, 13), (251, 255), (2376, 2403)]
+  graph 2 Braess (nonedges, edges) at q/q* = (0.6, 0.8, 1.0, 1.2, 1.5, 2.0) [(0, 0), (0, 0), (2, 1), (20, 16), (233, 240), (2309, 2259)]
+  graph 3 Braess (nonedges, edges) at q/q* = (0.6, 0.8, 1.0, 1.2, 1.5, 2.0) [(0, 0), (0, 0), (0, 1), (19, 23), (276, 240), (2496, 2356)]
+  graph 4 Braess (nonedges, edges) at q/q* = (0.6, 0.8, 1.0, 1.2, 1.5, 2.0) [(0, 0), (0, 0), (1, 0), (25, 10), (254, 238), (2438, 2335)]
+p=0.3 n= 400 c=0.5 | fraction: limit 0.002 nonedges 0.010 edges 0.011 | mean: limit     -1.01 nonedges     -1.21 edges     -1.21 | sd: limit      0.35 nonedges      0.52 edges      0.52
+p=0.3 n= 400 c=1.0 | fraction: limit 0.066 nonedges 0.095 edges 0.094 | mean: limit     -6.81 nonedges     -8.46 edges     -8.52 | sd: limit      4.52 nonedges      6.49 edges      6.51
+p=0.3 n= 400 c=1.5 | fraction: limit 0.146 nonedges 0.173 edges 0.168 | mean: limit    -33.02 nonedges    -43.92 edges    -44.49 | sd: limit     31.31 nonedges     47.18 edges     47.32
+p=0.3 n= 400 c=2.0 | fraction: limit 0.203 nonedges 0.226 edges 0.222 | mean: limit   -148.86 nonedges   -214.19 edges   -218.38 | sd: limit    179.38 nonedges    289.30 edges    289.93
+p=0.3 n= 400 c=3.0 | fraction: limit 0.274 nonedges 0.289 edges 0.280 | mean: limit  -2899.27 nonedges  -4916.66 edges  -5094.58 | sd: limit   4815.29 nonedges   9017.03 edges   9031.19
+p=0.3 n= 400 c=4.0 | fraction: limit 0.314 nonedges 0.365 edges 0.356 | mean: limit -56368.04 nonedges -86409.77 edges -92693.37 | sd: limit 116570.32 nonedges 253503.28 edges 253908.78
+p=0.3 n=1600 c=0.5 | fraction: limit 0.002 nonedges 0.005 edges 0.005 | mean: limit     -1.01 nonedges     -1.10 edges     -1.10 | sd: limit      0.35 nonedges      0.42 edges      0.42
+p=0.3 n=1600 c=1.0 | fraction: limit 0.066 nonedges 0.080 edges 0.080 | mean: limit     -6.81 nonedges     -7.60 edges     -7.58 | sd: limit      4.52 nonedges      5.41 edges      5.41
+p=0.3 n=1600 c=1.5 | fraction: limit 0.146 nonedges 0.160 edges 0.160 | mean: limit    -33.02 nonedges    -38.19 edges    -38.11 | sd: limit     31.31 nonedges     38.50 edges     38.45
+p=0.3 n=1600 c=2.0 | fraction: limit 0.203 nonedges 0.215 edges 0.215 | mean: limit   -148.86 nonedges   -179.48 edges   -179.19 | sd: limit    179.38 nonedges    228.89 edges    228.66
+p=0.3 n=1600 c=3.0 | fraction: limit 0.274 nonedges 0.282 edges 0.282 | mean: limit  -2899.27 nonedges  -3821.18 edges  -3823.85 | sd: limit   4815.29 nonedges   6683.66 edges   6680.38
+p=0.3 n=1600 c=4.0 | fraction: limit 0.314 nonedges 0.321 edges 0.321 | mean: limit -56368.04 nonedges -81397.39 edges -81714.90 | sd: limit 116570.32 nonedges 176553.96 edges 176552.22
+p=0.5 n= 400 c=0.5 | fraction: limit 0.000 nonedges 0.001 edges 0.000 | mean: limit     -0.54 nonedges     -0.61 edges     -0.61 | sd: limit      0.13 nonedges      0.19 edges      0.19
+p=0.5 n= 400 c=1.0 | fraction: limit 0.020 nonedges 0.034 edges 0.036 | mean: limit     -2.76 nonedges     -3.03 edges     -3.03 | sd: limit      1.34 nonedges      1.67 edges      1.68
+p=0.5 n= 400 c=1.5 | fraction: limit 0.080 nonedges 0.098 edges 0.103 | mean: limit     -8.98 nonedges     -9.92 edges     -9.94 | sd: limit      6.39 nonedges      7.81 edges      7.86
+p=0.5 n= 400 c=2.0 | fraction: limit 0.139 nonedges 0.159 edges 0.160 | mean: limit    -25.69 nonedges    -28.83 edges    -28.92 | sd: limit     23.63 nonedges     29.13 edges     29.31
+p=0.5 n= 400 c=3.0 | fraction: limit 0.220 nonedges 0.238 edges 0.238 | mean: limit   -187.15 nonedges   -219.60 edges   -220.53 | sd: limit    242.43 nonedges    312.06 edges    313.22
+p=0.5 n= 400 c=4.0 | fraction: limit 0.270 nonedges 0.282 edges 0.286 | mean: limit  -1310.38 nonedges  -1623.02 edges  -1629.38 | sd: limit   2136.30 nonedges   2907.47 edges   2912.89
+p=0.5 n=1600 c=0.5 | fraction: limit 0.000 nonedges 0.000 edges 0.000 | mean: limit     -0.54 nonedges     -0.58 edges     -0.58 | sd: limit      0.13 nonedges      0.16 edges      0.16
+p=0.5 n=1600 c=1.0 | fraction: limit 0.020 nonedges 0.027 edges 0.027 | mean: limit     -2.76 nonedges     -2.89 edges     -2.88 | sd: limit      1.34 nonedges      1.50 edges      1.50
+p=0.5 n=1600 c=1.5 | fraction: limit 0.080 nonedges 0.090 edges 0.091 | mean: limit     -8.98 nonedges     -9.45 edges     -9.42 | sd: limit      6.39 nonedges      7.07 edges      7.06
+p=0.5 n=1600 c=2.0 | fraction: limit 0.139 nonedges 0.149 edges 0.149 | mean: limit    -25.69 nonedges    -27.26 edges    -27.16 | sd: limit     23.63 nonedges     26.22 edges     26.17
+p=0.5 n=1600 c=3.0 | fraction: limit 0.220 nonedges 0.229 edges 0.229 | mean: limit   -187.15 nonedges   -203.24 edges   -202.31 | sd: limit    242.43 nonedges    273.99 edges    273.36
+p=0.5 n=1600 c=4.0 | fraction: limit 0.270 nonedges 0.277 edges 0.277 | mean: limit  -1310.38 nonedges  -1460.77 edges  -1454.04 | sd: limit   2136.30 nonedges   2473.33 edges   2467.76
