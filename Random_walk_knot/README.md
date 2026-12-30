@@ -80,8 +80,3 @@ The smallest nontrivial knots with trivial Alexander polynomial have eleven cros
 | `proof_flips.py`, `proof_decomposition.py`, `proof_current.py` | Lemma 10.5, the decomposition in the proof of Proposition 10.6, Lemma 10.7 |
 | `proof_onepoint.py`, `proof_onepoint_bound.py` | Lemma A.1 |
 | `rate_formula.cpp` | the formula of Theorem 3.3 for single loops |
-
-## Still to be decided by the author
-
-- a licence (for example MIT for the programs and CC BY 4.0 for the data),
-- the address of the public repository and the DOI, to be entered in `CITATION.cff` and in the paper.
