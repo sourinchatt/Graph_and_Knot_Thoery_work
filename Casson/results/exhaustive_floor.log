@@ -1,0 +1,9 @@
+n=4: 2 rooted curves so far, violations 0; min v2 by (c+,c-): (0,4):0/0 (1,3):0/0 (2,2):-1/-1
+n=5: 8 rooted curves so far, violations 0; min v2 by (c+,c-): (0,5):0/0 (1,4):0/0 (2,3):-1/-1
+n=6: 38 rooted curves so far, violations 0; min v2 by (c+,c-): (0,6):0/0 (1,5):0/0 (2,4):-2/-2 (3,3):-1/-1
+n=7: 151 rooted curves so far, violations 0; min v2 by (c+,c-): (0,7):0/0 (1,6):0/0 (2,5):-2/-2 (3,4):-2/-2
+n=8: 689 rooted curves so far, violations 0; min v2 by (c+,c-): (0,8):0/0 (1,7):0/0 (2,6):-3/-3 (3,5):-2/-2 (4,4):-4/-4
+n=9: 3267 rooted curves so far, violations 0; min v2 by (c+,c-): (0,9):0/0 (1,8):0/0 (2,7):-3/-3 (3,6):-3/-3 (4,5):-4/-4
+n=10: 15759 rooted curves so far, violations 0; min v2 by (c+,c-): (0,10):0/0 (1,9):0/0 (2,8):-4/-4 (3,7):-3/-3 (4,6):-6/-6 (5,5):-4/-4
+n=11: 80033 rooted curves so far, violations 0; min v2 by (c+,c-): (0,11):0/0 (1,10):0/0 (2,9):-4/-4 (3,8):-4/-4 (4,7):-6/-6 (5,6):-6/-6
+n=12: 411553 rooted curves so far, violations 0; min v2 by (c+,c-): (0,12):0/0 (1,11):0/0 (2,10):-5/-5 (3,9):-4/-4 (4,8):-8/-8 (5,7):-6/-6 (6,6):-9/-9

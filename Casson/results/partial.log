@@ -1,0 +1,9 @@
+n=4 curves 2 pairs 16 OK; max E_tau 0; k=3 cases 0; equality 16
+n=5 curves 6 pairs 90 OK; max E_tau -1; k=3 cases 0; equality 15
+n=6 curves 30 pairs 960 OK; max E_tau 0; k=3 cases 24; equality 168
+n=7 curves 113 pairs 7119 OK; max E_tau 0; k=3 cases 0; equality 133
+n=8 curves 538 pairs 68864 OK; max E_tau 0; k=3 cases 384; equality 1408
+n=9 curves 2578 pairs 657390 OK; max E_tau 1; k=3 cases 0; equality 603
+n=10 curves 12492 pairs 6395904 OK; max E_tau 0; k=3 cases 4720; equality 7680
+n=11 curves 64274 pairs 65752302 OK; max E_tau 1; k=3 cases 0; equality 1793
+n=12 curves 331520 pairs 678952960 OK; max E_tau 1; k=3 cases 52800; equality 31440

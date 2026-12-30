@@ -1,0 +1,5 @@
+data/bal4.txt: diagrams 132, (diagram,partition) pairs 2112, all steps OK, max T=2, n^2/8=2.000, equality cases 8
+data/bal5.txt: diagrams 955, (diagram,partition) pairs 30560, all steps OK, max T=2, n^2/8=3.125, equality cases 0
+data/bal6.txt: diagrams 7782, (diagram,partition) pairs 498048, all steps OK, max T=4, n^2/8=4.500, equality cases 0
+data/bal7.txt: diagrams 70441, (diagram,partition) pairs 9016448, all steps OK, max T=4, n^2/8=6.125, equality cases 0
+data/bal8.txt: diagrams 701352, (diagram,partition) pairs 179546112, all steps OK, max T=8, n^2/8=8.000, equality cases 144

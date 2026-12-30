@@ -1,0 +1,27 @@
+n=4 mode=0 prime_only=1: matchings 24, after prime filter 2, balanced (tau_0=+) 4, planar 2
+  max M = maxcut - cut_tau = 2 ; bound 2*floor(n^2/16) = 2 ; (min v2 = -1)
+  histogram of M: 2:2
+n=5 mode=0 prime_only=1: matchings 120, after prime filter 13, balanced (tau_0=+) 23, planar 6
+  max M = maxcut - cut_tau = 2 ; bound 2*floor(n^2/16) = 2 ; (min v2 = -1)
+  histogram of M: 0:1 2:5
+n=6 mode=0 prime_only=1: matchings 720, after prime filter 74, balanced (tau_0=+) 178, planar 30
+  max M = maxcut - cut_tau = 4 ; bound 2*floor(n^2/16) = 4 ; (min v2 = -2)
+  histogram of M: 2:24 4:6
+n=7 mode=0 prime_only=1: matchings 5040, after prime filter 544, balanced (tau_0=+) 1489, planar 113
+  max M = maxcut - cut_tau = 4 ; bound 2*floor(n^2/16) = 6 ; (min v2 = -2)
+  histogram of M: 0:1 2:28 4:84
+n=8 mode=0 prime_only=1: matchings 40320, after prime filter 4458, balanced (tau_0=+) 14376, planar 538
+  max M = maxcut - cut_tau = 8 ; bound 2*floor(n^2/16) = 8 ; (min v2 = -4)
+  histogram of M: 2:122 4:352 6:60 8:4
+n=9 mode=0 prime_only=1: matchings 362880, after prime filter 41221, balanced (tau_0=+) 152671, planar 2578
+  max M = maxcut - cut_tau = 8 ; bound 2*floor(n^2/16) = 10 ; (min v2 = -4)
+  histogram of M: 0:1 2:63 4:1452 6:918 8:144
+n=10 mode=0 prime_only=1: matchings 3628800, after prime filter 421412, balanced (tau_0=+) 1776574, planar 12492
+  max M = maxcut - cut_tau = 12 ; bound 2*floor(n^2/16) = 12 ; (min v2 = -6)
+  histogram of M: 2:340 4:3652 6:6000 8:2340 10:150 12:10
+n=11 mode=0 prime_only=1: matchings 39916800, after prime filter 4722881, balanced (tau_0=+) 22415721, planar 64274
+  max M = maxcut - cut_tau = 12 ; bound 2*floor(n^2/16) = 14 ; (min v2 = -6)
+  histogram of M: 0:1 2:121 4:10362 6:28633 8:19767 10:4741 12:649
+n=12 mode=0 prime_only=1: matchings 479001600, after prime filter 57553440, balanced (tau_0=+) 304688316, planar 331520
+  max M = maxcut - cut_tau = 18 ; bound 2*floor(n^2/16) = 18 ; (min v2 = -9)
+  histogram of M: 2:600 4:16400 6:107192 8:132562 10:57884 12:15970 14:792 16:114 18:6

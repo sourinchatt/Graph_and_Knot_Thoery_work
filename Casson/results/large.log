@@ -1,0 +1,6 @@
+random polygons: 3112 diagrams, max n=243, with |S|>=2: 1384, max |S|/n=1.00, max T/(n^2/8)=1.000; all steps OK
+trochoids: 2040 diagrams, max n=550, with |S|>=2: 2032, max |S|/n=1.00, max T/(n^2/8)=1.000; all steps OK
+curly curves: 384 diagrams, max n=137, with |S|>=2: 376, max |S|/n=1.00, max T/(n^2/8)=0.480; all steps OK
+never-balanced files: 72 diagrams, max n=47, with |S|>=2: 72, max |S|/n=0.33, max T/(n^2/8)=0.296; all steps OK
+random walks: 3200 diagrams, max n=300, with |S|>=2: 2928, max |S|/n=1.00, max T/(n^2/8)=0.500; all steps OK
+one-band walks: 3200 diagrams, max n=300, with |S|>=2: 2816, max |S|/n=1.00, max T/(n^2/8)=0.750; all steps OK

@@ -1,0 +1,5 @@
+VIOL abcadcedfebf +-++++ eps=-++-+- T=4 bound=2
+VIOL abcadcedfebf +-++++ eps=+--+-+ T=4 bound=2
+VIOL abcdbedfeafc +-+--- eps=++--+- T=4 bound=2
+VIOL abcdbedfeafc +-+--- eps=--++-+ T=4 bound=2
+data/bal6.txt n=6: 7782 diagrams, viol 4; max T/bound: (0,6):0/0 (1,5):0/0 (2,4):4/4 (3,3):4/2

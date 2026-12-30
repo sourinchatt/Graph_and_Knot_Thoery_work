@@ -1,0 +1,3 @@
+47 abcdefghbijklgmcinolfpqrstuvwxyqz{|u}yp~|trzx}s{~djnahmwveko -++++---+++--++----++-++---++--+--+---+-++--+-- Et=3 Smin=3 prime=True E=255 cut_tau=126 n2/8=276.125
+47 abcdefghijkalmneopqrstuvwxblyndzpgfoz{|}~|sr~}tq{wjhuxkivcmy ---+++-++----++-++--++---++++-++-++--+++--++-++ Et=2 Smin=3 prime=False E=338 cut_tau=168 n2/8=276.125
+47 abcdefghicjklmngopdjqrstulkqvwxytzrv{|}uzsw{~}yx|~ahoembipfn --++++---++-++--+++--+++--++-+++--+++--++-++-+- Et=6 Smin=3 prime=True E=226 cut_tau=110 n2/8=276.125
