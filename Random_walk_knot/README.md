@@ -1,6 +1,9 @@
 # The knots a random walker ties: code and data
 
 Programs, summary data and scripts behind the paper *The knots a random walker ties: knotting and linking of erased loops in three dimensions* (Sourin Chatterjee).
+
+Publication: [AlphaXiv](https://www.alphaxiv.org/abs/2612.random-walk-erased-loops-knots)
+
 Every number and figure in Sections 11 and 12 can be recomputed from the tables in this folder, and the tests of Appendix B can be run again.
 
     make                        # builds all programs into bin/ (g++; those marked * below, and detector_loops, need a CPU with AVX-512)
