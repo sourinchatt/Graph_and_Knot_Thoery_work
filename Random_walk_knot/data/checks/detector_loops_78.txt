@@ -1,0 +1,2 @@
+5.9e+09 steps, 362825 loops with 512 to 3000 edges
+classified again: 418 knotted and 417 unknotted loops; disagreements with the older program: 0, with the calculation on the unsimplified polygon (up to 638 crossings): 0

@@ -1,0 +1,7 @@
+40 walks of 1e+08 steps; share of the steps in loops longer than 65536: 0.0601
+k = (pi,0,0)          partial sum up to 65536: 0.6028 +- 0.0008   estimate of the full sum: 0.6661 +- 0.0008   (-0.6 standard errors from 2/3)
+k = (pi/2,0,0)        partial sum up to 65536: 0.5947 +- 0.0008   estimate of the full sum: 0.6664 +- 0.0007   (-0.3 standard errors from 2/3)
+k = (pi/4,0,0)        partial sum up to 65536: 0.5759 +- 0.0009   estimate of the full sum: 0.6683 +- 0.0008   (1.9 standard errors from 2/3)
+k = (pi/8,0,0)        partial sum up to 65536: 0.5463 +- 0.0012   estimate of the full sum: 0.6663 +- 0.0010   (-0.4 standard errors from 2/3)
+k = (pi/2,pi/2,0)     partial sum up to 65536: 0.6036 +- 0.0006   estimate of the full sum: 0.6667 +- 0.0005   (0.2 standard errors from 2/3)
+k = (pi/3,pi/5,pi/7)  partial sum up to 65536: 0.5909 +- 0.0008   estimate of the full sum: 0.6663 +- 0.0006   (-0.6 standard errors from 2/3)

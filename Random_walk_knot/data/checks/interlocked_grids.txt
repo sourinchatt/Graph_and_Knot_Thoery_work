@@ -1,0 +1,14 @@
+inner grid 2^3: index 0.794974, per dual vertex 0.09937, per independent loop of the inner grid 0.15899  (0.0 s)
+inner grid 3^3: index 4.956013, per dual vertex 0.18356, per independent loop of the inner grid 0.17700  (0.0 s)
+inner grid 4^3: index 15.200812, per dual vertex 0.23751, per independent loop of the inner grid 0.18766  (0.0 s)
+inner grid 5^3: index 34.317919, per dual vertex 0.27454, per independent loop of the inner grid 0.19499  (0.1 s)
+inner grid 6^3: index 65.146378, per dual vertex 0.30160, per independent loop of the inner grid 0.20045  (0.2 s)
+inner grid 7^3: index 110.558384, per dual vertex 0.32233, per independent loop of the inner grid 0.20474  (0.5 s)
+inner grid 8^3: index 173.449450, per dual vertex 0.33877, per independent loop of the inner grid 0.20822  (1.1 s)
+inner grid 9^3: index 256.732437, per dual vertex 0.35217, per independent loop of the inner grid 0.21113  (2.6 s)
+inner grid 10^3: index 363.333642, per dual vertex 0.36333, per independent loop of the inner grid 0.21360  (5.6 s)
+inner grid 11^3: index 496.190078, per dual vertex 0.37279, per independent loop of the inner grid 0.21573  (11.7 s)
+inner grid 12^3: index 658.247506, per dual vertex 0.38093, per independent loop of the inner grid 0.21760  (24.2 s)
+fit to n = 4, ..., 12: limit 0.5006, with the term 1/n^2 0.5015
+fit to n = 6, ..., 12: limit 0.5010, with the term 1/n^2 0.5028
+fit to n = 8, ..., 12: limit 0.5016, with the term 1/n^2 0.5035

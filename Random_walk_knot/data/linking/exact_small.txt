@@ -1,0 +1,9 @@
+vertices 12 edges 20
+spanning trees 31500
+plaquette round edge curl check (0, {-1})
+2x1 rectangle curl check (0, {-1})
+bent curve curl check (0, {-1})
+connected spanning unicycles 55685
+plaquette round edge   det(Delta_theta)=12430.11254231  CRSF sum=12430.11254231 | sum_U lk^2=16425  kappa*E(c)=16425.000000  E(c)=0.521429
+2x1 rectangle          det(Delta_theta)=12750.55889423  CRSF sum=12750.55889423 | sum_U lk^2=16800  kappa*E(c)=16800.000000  E(c)=0.533333
+bent curve             det(Delta_theta)=14700.45273268  CRSF sum=14700.45273269 | sum_U lk^2=19425  kappa*E(c)=19425.000000  E(c)=0.616667

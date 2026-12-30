@@ -1,0 +1,2 @@
+L 1536 share 6.8261e-03 +- 3.2e-04 samples 1320672 knotted 9015 episodes 1407 trefoil 0.969 half-distance2 1877.16 accept 0.297
+L 2304 share 1.0940e-02 +- 6.2e-04 samples 848352 knotted 9281 episodes 1090 trefoil 0.934 half-distance2 3039.24 accept 0.283

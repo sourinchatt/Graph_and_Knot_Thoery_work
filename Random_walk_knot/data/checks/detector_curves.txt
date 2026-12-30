@@ -1,0 +1,9 @@
+torus knot (2,3)     is of type 3_1   raw: det 3 (3 crossings)   simplified 150 -> 6 vertices: det 3 (3 crossings)   Alexander polynomial correct
+torus knot (2,5)     is of type 5_1   raw: det 5 (5 crossings)   simplified 150 -> 8 vertices: det 5 (5 crossings)   Alexander polynomial correct
+torus knot (2,7)     is of type 7_1   raw: det 7 (9 crossings)   simplified 150 -> 12 vertices: det 7 (7 crossings)   Alexander polynomial correct
+torus knot (3,4)     is of type 8_19  raw: det 3 (8 crossings)   simplified 150 -> 8 vertices: det 3 (8 crossings)   Alexander polynomial correct
+torus curve (1,5)    is of type 0_1   raw: det 1 (2 crossings)   simplified 150 -> 3 vertices: det 1 (0 crossings)   Alexander polynomial correct
+figure-eight curve   is of type 4_1   raw: det 5 (4 crossings)   simplified 150 -> 8 vertices: det 5 (8 crossings)   Alexander polynomial correct
+Lissajous (3,2,7)    is of type 5_2   raw: det 7 (10 crossings)   simplified 200 -> 9 vertices: det 7 (7 crossings)   Alexander polynomial correct
+Lissajous (3,2,5)    is of type 6_1   raw: det 9 (9 crossings)   simplified 200 -> 9 vertices: det 9 (7 crossings)   Alexander polynomial correct
+0 of 8 wrong

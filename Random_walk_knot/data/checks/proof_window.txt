@@ -1,0 +1,2 @@
+T=6 W=3000 J=3000 windows=100000000 F=4645 (4.64e-05) past meets ball=76 ok=4569 FAIL=0  bound T/T^2=0.167 observed=0.016
+ L=4:3903 L=6:742
