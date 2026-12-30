@@ -1,0 +1,28 @@
+c=6: 13870 kernels, exact data and 2 tangent lines each in 21s
+ m=25 done, 21s
+ m=50 done, 22s
+ m=75 done, 24s
+ m=100 done, 25s
+ m=125 done, 26s
+ m=150 done, 27s
+ m=175 done, 28s
+ m=200 done, 29s
+ m=214 done, 30s
+c=6 m=10..214: kernels excluded by stored lines 2733282, by tangent at m 450, branch-and-bound runs 236 (nodes 852, loose 0); time 30s
+  n=5 (m=10): other   K_E=367/20
+  n=18 (m=23): III   K_E=3121/46
+  n=19 (m=24): III / other   K_E=3449/48
+  n=20 (m=25): III   K_E=3797/50
+  n=95 (m=100): II   K_E=144921/400
+  n=96 (m=101): II / II   K_E=110924/303
+  n=97 (m=102): II   K_E=50305/136
+  n=98 (m=103): II / II   K_E=230927/618
+  n=99 (m=104): II   K_E=471079/1248
+  n=147 (m=152): II / II   K_E=340037/608
+  n=148 (m=153): II   K_E=86149/153
+  n=149 (m=154): II / II   K_E=349175/616
+  n=150 (m=155): II   K_E=17119/30
+  n=198 (m=203): II / II   K_E=916277/1218
+  n=199 (m=204): II   K_E=205651/272
+  n=200 (m=205): II / II   K_E=467306/615
+  n=201 (m=206): II   K_E=629235/824

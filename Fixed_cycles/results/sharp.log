@@ -1,0 +1,15 @@
+m=36c-31+0: I > relaxed II for all c >= 134  leading 96*J**2
+m=36c-31+1: I > relaxed II for all c >= 63  leading 216*J**2
+m=36c-31+2: I > relaxed II for all c >= 31  leading 480*J**2
+=> for all m in [36c-31,36c-2]: I beats II for every c >= 134
+m=36c-31-1: II > I for all c >= 4  leading 8*J
+m=36c-31-2: II > I for all c >= 4  leading 24*J
+m=36c-31-3: II > I for all c >= 4  leading 40*J
+m=36c-31-4: II > I for all c >= 4  leading 56*J
+m=36c-31-5: II > I for all c >= 4  leading 72*J
+m=36c-31-6: II > I for all c >= 4  leading 88*J
+m=36c-31-7: II > I for all c >= 4  leading 104*J
+m=36c-31-8: II > I for all c >= 4  leading 120*J
+quadratic coefficient in m: -6*J - 1 (negative => concave in m => check endpoints)
+  endpoint 30*J + 120 : positive for c >= 4
+  endpoint 36*J + 105 : positive for c >= 4

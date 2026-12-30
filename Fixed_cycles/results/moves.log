@@ -1,0 +1,16 @@
+move identities, violations: 0
+D_I (residue 0) matches m/24-(47J+107)/12-Gamma/m : True
+  rounding loss * m, A=1 mod 4 : (6*J + 19)/24
+  rounding loss * m, A=2 opp ends : 5/6
+  rounding loss * m, A=2 same end : (2*J + 3)/2
+  rounding loss * m, A=3 mod 4 : (6*J + 19)/24
+D_III even : -9*J/4 - 6 + (-4*J**3/3 - 12*J**2 - 223*J/6 - 149/4)/m 
+  odd loss*m: (J + 3)/4
+II: b* = (-12*J**2 + 3*J*m - 51*J + 8*m - 54)/(3*(4*J + 9))
+II: relaxed max: m*D_II = (-192*J**4 - 1728*J**3 - 6000*J**2 - 9135*J + m**2*(3*J + 13) + m*(-444*J**2 - 2163*J - 2619) - 4941)/(36*(4*J + 9))
+I-II at m=36c-1+t, c=7+s : all coefficients positive: True  min coeff 6 denominator 72*m*(4*J + 9)
+I-III at m=36c-1+t, c=7+s : all coefficients positive: True  min coeff 1 denominator 24*m
+m(D_III,odd - D_I,res0) = -6*J**2 - 109*J/4 - m**2/24 + m*(5*J/3 + 35/12) - 277/8
+   at m= 30*J + 120 : 13*J**2/2 - 159*J/4 - 2277/8
+   at m= 36*J + 58 : 5*J/12 - 45/8
+I-II closed form: True  I-III closed form: True

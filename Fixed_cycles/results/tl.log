@@ -1,0 +1,10 @@
+c=7: 45 TL shapes, setup 0s
+  n=21 (m=27): TL optimum = III   K_E=4531/54
+  n=127 (m=133): TL optimum = II   K_E=412213/798
+  n=236 (m=242): TL optimum = I   K_E=2777381/2904
+c=7: TL optimum equals the best of I,II,III for 290 of 290 values of m; time 0s
+c=8: 119 TL shapes, setup 0s
+  n=24 (m=31): TL optimum = III   K_E=6281/62
+  n=160 (m=167): TL optimum = II   K_E=692875/1002
+  n=266 (m=273): TL optimum = I   K_E=625561/546
+c=8: TL optimum equals the best of I,II,III for 322 of 322 values of m; time 1s

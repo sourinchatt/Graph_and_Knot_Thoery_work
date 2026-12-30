@@ -1,0 +1,30 @@
+c=4: 111 kernels, exact data and 2 tangent lines each in 0s
+ m=25 done, 0s
+ m=50 done, 0s
+ m=75 done, 0s
+ m=100 done, 0s
+ m=125 done, 0s
+ m=142 done, 0s
+c=4 m=8..142: kernels excluded by stored lines 14357, by tangent at m 21, branch-and-bound runs 163 (nodes 717, loose 0); time 0s
+  n=5 (m=8): other   K_E=14089/960
+  n=13 (m=16): STAR   K_E=355/8
+  n=32 (m=35): III   K_E=7433/70
+  n=33 (m=36): III / STAR   K_E=985/9
+  n=34 (m=37): III   K_E=8343/74
+  n=35 (m=38): II   K_E=52907/456
+  n=50 (m=53): II / II   K_E=8771/53
+  n=51 (m=54): II   K_E=36461/216
+  n=52 (m=55): II / II   K_E=18929/110
+  n=53 (m=56): II   K_E=117857/672
+  n=77 (m=80): II / II   K_E=244249/960
+  n=78 (m=81): II   K_E=20876/81
+  n=79 (m=82): II / II   K_E=256835/984
+  n=80 (m=83): II   K_E=43875/166
+  n=104 (m=107): II / II   K_E=220405/642
+  n=105 (m=108): II   K_E=149735/432
+  n=106 (m=109): II / II   K_E=114415/327
+  n=107 (m=110): II   K_E=466207/1320
+  n=131 (m=134): II / II   K_E=231645/536
+  n=132 (m=135): II   K_E=117577/270
+  n=133 (m=136): II / II   K_E=238683/544
+  n=134 (m=137): II   K_E=181682/411

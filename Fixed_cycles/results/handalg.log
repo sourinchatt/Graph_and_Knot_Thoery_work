@@ -1,0 +1,14 @@
+shape (b), x(9J+10): 39*J**2/20 + 2939*J/60 - 49/6
+shape (c), x(3J+4): 113*J**2/20 + 427*J/12 + 161/15
+g>=5:  c*(209*g/90 - 191/12 + 25/g) - 307*g/180 + 241/60
+   at c=g: 209*g**2/90 - 793*g/45 + 1741/60   c=7,g=5: 7/20  c=7,g=6: 136/15
+P(36c-31,eps=0)  = 96*J**2 - 12120*J - 40556
+P(36c-30,eps max)= 216*J**2 - 11856*J - 41382
+P+rounding at 30c   = -936*J**3 - 2844*J**2 - 5046*J - 84141/2
+P+rounding at 36c-39= -1368*J**2 - 16476*J - 74691/2
+J=0: P(m) roots [13.59212, 526.4079]
+J=1: P(m) roots [16.23232, 206.6248]
+J=2: P(m) roots [19.67848, 215.7061]
+I-III at 36c-31, times m: 869*J/12 + 5653/24
+True [('E_g', True), ('e_g', True), ('beta_J', True), ('gamma_J', True), ('P at 36c-1', True), ('dP/dm at 36c-1', True), ('dP/dm at 36c-31', True)]
+min slack of bounds for shapes b, c: {'b': np.float64(2.2218462823726544), 'c': np.float64(0.003530166880636898)}
